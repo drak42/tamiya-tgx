@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" font-family="Helvetica,Arial,sans-serif" role="img"><title>Drivetrain and gearing</title><desc>Power flow from engine to wheels and the three factory gear sets</desc><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs><rect width="900" height="400" rx="10" fill="#f8fafc"/>
+<text x="24" y="34" font-size="20" fill="#0f172a" text-anchor="start" font-weight="700">Drivetrain and gearing</text>
+<rect x="24" y="60" width="115" height="46" rx="4" fill="#fdba74" stroke="#334155" stroke-width="1.5"/>
+<text x="81" y="88" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="700">Engine</text>
+<line x1="140" y1="83" x2="167" y2="83" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="169" y="60" width="115" height="46" rx="4" fill="#fde68a" stroke="#334155" stroke-width="1.5"/>
+<text x="226" y="88" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="700">Clutch bell</text>
+<line x1="285" y1="83" x2="312" y2="83" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="314" y="60" width="115" height="46" rx="4" fill="#fbbf24" stroke="#334155" stroke-width="1.5"/>
+<text x="371" y="88" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="700">Spur gear</text>
+<line x1="430" y1="83" x2="457" y2="83" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="459" y="60" width="115" height="46" rx="4" fill="#93c5fd" stroke="#334155" stroke-width="1.5"/>
+<text x="516" y="88" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="700">Bevel gears</text>
+<line x1="575" y1="83" x2="602" y2="83" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="604" y="60" width="115" height="46" rx="4" fill="#c7d2fe" stroke="#334155" stroke-width="1.5"/>
+<text x="661" y="88" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="700">Drive shafts</text>
+<line x1="720" y1="83" x2="747" y2="83" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="749" y="60" width="115" height="46" rx="4" fill="#cbd5e1" stroke="#334155" stroke-width="1.5"/>
+<text x="806" y="88" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="700">Wheels</text>
+<text x="24" y="135" font-size="13" fill="#475569" text-anchor="start" font-weight="400">The brake disc sits on the spur gear shaft. A central propeller shaft carries drive to the front gearbox.</text>
+<text x="36" y="175" font-size="14" fill="#475569" text-anchor="start" font-weight="700">Gear set</text>
+<text x="400" y="175" font-size="14" fill="#475569" text-anchor="start" font-weight="700">Pinion / spur</text>
+<text x="570" y="175" font-size="14" fill="#475569" text-anchor="start" font-weight="700">First gear</text>
+<text x="720" y="175" font-size="14" fill="#475569" text-anchor="start" font-weight="700">Second gear</text>
+<rect x="24" y="190" width="852" height="40" rx="4" fill="#dbeafe" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="36" y="216" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">Standard single speed</text>
+<text x="400" y="216" font-size="14" fill="#1e293b" text-anchor="start" font-weight="400">16 / 50</text>
+<text x="570" y="216" font-size="14" fill="#1e293b" text-anchor="start" font-weight="400">3.13 : 1</text>
+<text x="720" y="216" font-size="14" fill="#1e293b" text-anchor="start" font-weight="400">None</text>
+<rect x="24" y="238" width="852" height="40" rx="4" fill="#dcfce7" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="36" y="264" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">Two-speed 53201, 15/19 pinion</text>
+<text x="400" y="264" font-size="14" fill="#1e293b" text-anchor="start" font-weight="400">15 / 51 and 19 / 47</text>
+<text x="570" y="264" font-size="14" fill="#1e293b" text-anchor="start" font-weight="400">3.40 : 1</text>
+<text x="720" y="264" font-size="14" fill="#1e293b" text-anchor="start" font-weight="400">2.47 : 1</text>
+<rect x="24" y="286" width="852" height="40" rx="4" fill="#fef9c3" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="36" y="312" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">Two-speed, 16/20 pinion 53283</text>
+<text x="400" y="312" font-size="14" fill="#1e293b" text-anchor="start" font-weight="400">16 / 51 and 20 / 47</text>
+<text x="570" y="312" font-size="14" fill="#1e293b" text-anchor="start" font-weight="400">3.19 : 1</text>
+<text x="720" y="312" font-size="14" fill="#1e293b" text-anchor="start" font-weight="400">2.35 : 1</text>
+<text x="24" y="356" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">Higher number: more acceleration. Lower number: more top speed.</text>
+<text x="24" y="380" font-size="13" fill="#475569" text-anchor="start" font-weight="400">Ratios are spur teeth divided by pinion teeth. They leave out the bevel gears, which are the same in each case.</text>
+</svg>

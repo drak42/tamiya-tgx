@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="Helvetica,Arial,sans-serif" role="img"><title>Choose a path for your TGX</title><desc>Four build paths: restore, reliable runner, race specification and electric</desc><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs><rect width="900" height="420" rx="10" fill="#f8fafc"/>
+<text x="24" y="34" font-size="20" fill="#0f172a" text-anchor="start" font-weight="700">Choose a path for your TGX</text>
+<rect x="24" y="60" width="204" height="260" rx="8" fill="#dbeafe" stroke="#64748b" stroke-width="1.5"/>
+<text x="126" y="92" font-size="18" fill="#0f172a" text-anchor="middle" font-weight="700">Restore</text>
+<text x="126" y="128" font-size="13.5" fill="#1e293b" text-anchor="middle" font-weight="400">Original engine and body</text>
+<text x="126" y="155" font-size="13.5" fill="#1e293b" text-anchor="middle" font-weight="400">New old stock parts</text>
+<text x="126" y="182" font-size="13.5" fill="#1e293b" text-anchor="middle" font-weight="400">Keep every old part</text>
+<text x="126" y="209" font-size="13.5" fill="#1e293b" text-anchor="middle" font-weight="400">Original tyres for display</text>
+<text x="126" y="236" font-size="13.5" fill="#1e293b" text-anchor="middle" font-weight="400">Highest cost per part</text>
+<text x="126" y="296" font-size="14" fill="#1d4ed8" text-anchor="middle" font-weight="700">For collectors</text>
+<rect x="240" y="60" width="204" height="260" rx="8" fill="#dcfce7" stroke="#64748b" stroke-width="1.5"/>
+<text x="342" y="92" font-size="18" fill="#0f172a" text-anchor="middle" font-weight="700">Reliable runner</text>
+<text x="342" y="128" font-size="13.5" fill="#1e293b" text-anchor="middle" font-weight="400">Full ball bearings</text>
+<text x="342" y="155" font-size="13.5" fill="#1e293b" text-anchor="middle" font-weight="400">Fresh seals and fuel tube</text>
+<text x="342" y="182" font-size="13.5" fill="#1e293b" text-anchor="middle" font-weight="400">Aluminium engine mounts</text>
+<text x="342" y="209" font-size="13.5" fill="#1e293b" text-anchor="middle" font-weight="400">New spur and clutch shoes</text>
+<text x="342" y="236" font-size="13.5" fill="#1e293b" text-anchor="middle" font-weight="400">Any sound .15 engine</text>
+<text x="342" y="296" font-size="14" fill="#1d4ed8" text-anchor="middle" font-weight="700">Best first step</text>
+<rect x="456" y="60" width="204" height="260" rx="8" fill="#fef9c3" stroke="#64748b" stroke-width="1.5"/>
+<text x="558" y="92" font-size="18" fill="#0f172a" text-anchor="middle" font-weight="700">TRF race spec</text>
+<text x="558" y="128" font-size="13.5" fill="#1e293b" text-anchor="middle" font-weight="400">Two-speed gearbox</text>
+<text x="558" y="155" font-size="13.5" fill="#1e293b" text-anchor="middle" font-weight="400">Rear ball differential</text>
+<text x="558" y="182" font-size="13.5" fill="#1e293b" text-anchor="middle" font-weight="400">Front one-way</text>
+<text x="558" y="209" font-size="13.5" fill="#1e293b" text-anchor="middle" font-weight="400">Stabilisers, upper deck</text>
+<text x="558" y="236" font-size="13.5" fill="#1e293b" text-anchor="middle" font-weight="400">Aluminium uprights</text>
+<text x="558" y="296" font-size="14" fill="#1d4ed8" text-anchor="middle" font-weight="700">Copy kit 44015</text>
+<rect x="672" y="60" width="204" height="260" rx="8" fill="#ede9fe" stroke="#64748b" stroke-width="1.5"/>
+<text x="774" y="92" font-size="18" fill="#0f172a" text-anchor="middle" font-weight="700">Electric</text>
+<text x="774" y="128" font-size="13.5" fill="#1e293b" text-anchor="middle" font-weight="400">Remove engine and tank</text>
+<text x="774" y="155" font-size="13.5" fill="#1e293b" text-anchor="middle" font-weight="400">Fit a motor mount</text>
+<text x="774" y="182" font-size="13.5" fill="#1e293b" text-anchor="middle" font-weight="400">Speed control, battery</text>
+<text x="774" y="209" font-size="13.5" fill="#1e293b" text-anchor="middle" font-weight="400">Metal spur gear</text>
+<text x="774" y="236" font-size="13.5" fill="#1e293b" text-anchor="middle" font-weight="400">Custom work needed</text>
+<text x="774" y="296" font-size="14" fill="#1d4ed8" text-anchor="middle" font-weight="700">Good for a bare chassis</text>
+<text x="450" y="355" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="700">Every path starts the same way: strip, clean, inspect and replace the plain bushes.</text>
+<text x="450" y="383" font-size="14" fill="#475569" text-anchor="middle" font-weight="400">Keep the parts you remove. Original TGX parts are getting harder to find.</text>
+</svg>
